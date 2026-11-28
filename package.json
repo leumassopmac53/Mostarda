@@ -1,0 +1,19 @@
+{
+  "name": "mostarda",
+  "version": "0.0.1",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "build": "node esbuild.mjs",
+    "dev": "node esbuild.mjs --watch",
+    "check": "tsc --noEmit"
+  },
+  "author": "Samuel Campos",
+  "license": "UNLICENSED",
+  "description": "",
+  "type": "module",
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "typescript": "5.9"
+  }
+}
