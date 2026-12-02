@@ -2,7 +2,13 @@
   "compilerOptions": {
     "target": "ES2022",
     "module": "ESNext",
+    "allowImportingTsExtensions": true,
     "moduleResolution": "Bundler",
+    "paths": {
+      "@errors/*": ["./src/errors/*"],
+      "@core/*": ["./src/core/*"]
+    },
+    "baseUrl": ".",
     "strict": true,
     "noEmit": true
   },

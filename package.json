@@ -3,7 +3,7 @@
   "version": "0.0.1",
   "main": "index.js",
   "scripts": {
-    "test": "node --test",
+    "test": "npx tsx --tsconfig tsconfig.test.json --test ./**/*.test.ts",
     "build": "node esbuild.mjs",
     "dev": "node esbuild.mjs --watch",
     "check": "tsc --noEmit"
