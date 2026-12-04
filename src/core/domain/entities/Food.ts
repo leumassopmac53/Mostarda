@@ -38,6 +38,7 @@ class Food{
     }
 
     function valideLength(prop: string, leng: number, message: string): void {
+      if(prop.trim().length === 0) throw new DomainError('propriedade não pode ser vazia')
       if(prop.length > leng) throw new DomainError(message)
     }
     
@@ -90,5 +91,27 @@ class Food{
     this.#price = price
     this.#points = points
     this.#category = category
+  }
+
+  // GETTERS
+
+  get id() {
+    return this.#id
+  }
+  
+  get nameFood() {
+    return this.#nameFood
+  }
+  
+  get points() {
+    return this.#points
+  }
+  
+  get price() {
+    return this.#price
+  }
+  
+  get category() {
+    return this.#category
   }
 }
