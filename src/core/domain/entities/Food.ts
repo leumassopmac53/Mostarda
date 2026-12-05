@@ -42,7 +42,7 @@ class Food{
       if(prop.length > leng) throw new DomainError(message)
     }
     
-    function valideMinMax(prop: number, min: number, max: number, message: string): void {
+    function valideMinMax(prop: number, max: number, min: number, message: string): void {
       if(prop > max) throw new DomainError(message)
       if(prop < min) throw new DomainError(message)
     }
@@ -82,9 +82,10 @@ class Food{
   // CONSTRUCTOR
 
   constructor(config: Config) {
+    this.#validate(config)
+    
     const {id, nameFood, points, price, category} = config
 
-    this.#validate(config)
     
     this.#id = id
     this.#nameFood = nameFood
@@ -115,3 +116,5 @@ class Food{
     return this.#category
   }
 }
+
+export default Food
