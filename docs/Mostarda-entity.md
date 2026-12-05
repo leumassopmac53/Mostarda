@@ -41,7 +41,7 @@ Tipo `number`, escala de `0` a `100`. Sobe com `play()` e cai naturalmente quand
 
 ---
 
-## Regras de Negóimento
+## Regras de Negócio 
 
 ### Construtor
 
@@ -137,4 +137,4 @@ Brinca com o Mostarda. Aumenta felicidade e gasta energia.
 
 ---
 
-*Documento gerado para referência de negócio e implementação.*
+*Documento gerado por IA e alterado e supervisionado pelo dev Samuel Campos.*
